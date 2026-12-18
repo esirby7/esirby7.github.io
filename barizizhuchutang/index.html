@@ -1,0 +1,930 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>溏心volg_溏心volg记录日常美食_溏心volg生活方式品牌</title>
+<meta name="description" content="溏心volg是记录溏心蛋、慢煮美食与治愈生活方式的内容品牌，原创溏心volg视频、溏心volg食谱与溏心volg周边，陪你过好每一天。">
+<meta name="keywords" content="溏心volg,溏心volg记录日常美食,溏心volg生活方式品牌,溏心蛋,慢煮美食">
+<meta name="author" content="溏心volg">
+<meta property="og:title" content="溏心volg_溏心volg记录日常美食_溏心volg生活方式品牌">
+<meta property="og:description" content="溏心volg是记录溏心蛋、慢煮美食与治愈生活方式的内容品牌。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%23f6c453'/%3E%3Ccircle cx='32' cy='32' r='14' fill='%23f08a24'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#e0662a;
+  --brand-dark:#b54a18;
+  --brand-soft:#fbdcc8;
+  --accent:#f6c453;
+  --ink:#22262b;
+  --ink-soft:#4e565f;
+  --line:#e3e0da;
+  --bg:#faf7f3;
+  --bg-alt:#f2eee7;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 8px 28px rgba(34,38,43,.08);
+  --wrap:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px;}
+ul{margin:0;padding:0;list-style:none;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em;}
+h1{font-size:clamp(1.9rem,4.6vw,3.2rem);}
+h2{font-size:clamp(1.45rem,2.7vw,2.1rem);}
+h3{font-size:clamp(1.08rem,1.6vw,1.3rem);}
+p{margin:0 0 1em;}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 5vw;}
+section{padding:clamp(48px,7vw,96px) 0;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--brand-dark);background:var(--brand-soft);padding:.32em .9em;border-radius:999px;margin-bottom:1em;font-weight:700;
+}
+.lead{color:var(--ink-soft);max-width:62ch;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(250,247,243,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;min-height:66px;flex-wrap:wrap;}
+.logo{
+  font-weight:800;font-size:1.22rem;letter-spacing:.04em;display:flex;align-items:center;gap:.5rem;
+}
+.logo-dot{width:20px;height:20px;border-radius:50%;background:radial-gradient(circle at 40% 38%,var(--accent),var(--brand) 70%);flex:0 0 auto;}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .8rem;font-size:.95rem;color:var(--ink);cursor:pointer;
+}
+.nav-menu{display:flex;gap:.35rem;margin-left:auto;align-items:center;}
+.nav-menu a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);transition:.2s;
+}
+.nav-menu a:hover{background:var(--brand-soft);color:var(--brand-dark);}
+.nav-menu a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;padding-top:clamp(40px,6vw,80px);
+  background:
+    radial-gradient(900px 420px at 88% -8%,rgba(246,196,83,.38),transparent 62%),
+    radial-gradient(700px 400px at 6% 20%,rgba(224,102,42,.14),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(24px,4vw,56px);align-items:center;}
+.hero-badge{display:inline-flex;align-items:center;gap:.45rem;font-size:.85rem;color:var(--brand-dark);font-weight:700;background:var(--card);border:1px solid var(--line);padding:.35rem .9rem;border-radius:999px;margin-bottom:1.1rem;}
+.hero-badge i{width:8px;height:8px;border-radius:50%;background:var(--brand);animation:pulse 2.2s infinite;}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.7)}}
+.hero h1 span{color:var(--brand);}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(224,102,42,.28);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);}
+.btn-ghost{background:var(--card);border-color:var(--line);color:var(--ink);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px);}
+.hero-figure{position:relative;border-radius:26px;overflow:hidden;box-shadow:var(--shadow);background:var(--bg-alt);}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-caption{
+  position:absolute;left:14px;bottom:14px;right:14px;background:rgba(34,38,43,.72);color:#fff;
+  padding:.7rem .95rem;border-radius:14px;font-size:.85rem;line-height:1.5;backdrop-filter:blur(6px);
+}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;border-top:1px solid var(--line);padding-top:1.4rem;}
+.stat strong{display:block;font-size:clamp(1.4rem,2.4vw,1.9rem);color:var(--brand-dark);line-height:1.1;}
+.stat span{font-size:.85rem;color:var(--ink-soft);}
+
+/* section heads */
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:2rem;}
+.sec-head p{margin:0;}
+
+/* cards */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-soft);}
+.card-media{position:relative;background:var(--bg-alt);}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.tag{
+  position:absolute;left:12px;top:12px;background:rgba(255,255,255,.92);color:var(--brand-dark);
+  font-size:.74rem;font-weight:700;padding:.25rem .7rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;gap:.5rem;}
+.card-body h3{margin:0;font-size:1.06rem;}
+.card-body p{font-size:.92rem;color:var(--ink-soft);margin:0;flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:var(--ink-soft);padding-top:.4rem;border-top:1px dashed var(--line);}
+.card-actions{display:flex;gap:.4rem;}
+.chip-btn{
+  background:var(--bg-alt);border:1px solid transparent;border-radius:999px;padding:.28rem .7rem;
+  font-size:.8rem;color:var(--ink-soft);cursor:pointer;transition:.18s;
+}
+.chip-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip-btn.liked{background:var(--brand);color:#fff;}
+.chip-btn.saved{background:var(--accent);color:#5a3d05;}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;}
+.filter-btn{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.45rem 1.05rem;
+  font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:.18s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.filter-btn.active{background:var(--ink);color:#fff;border-color:var(--ink);}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem;}
+.search-row input{
+  flex:1 1 240px;padding:.72rem 1rem;border-radius:12px;border:1px solid var(--line);
+  background:var(--card);font-size:.95rem;color:var(--ink);
+}
+.search-row input::placeholder{color:#9aa1a9;}
+.no-result{padding:2rem;text-align:center;color:var(--ink-soft);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);display:none;}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,60px);align-items:center;}
+.split-figure{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);}
+.split-figure img{width:100%;aspect-ratio:5/4;object-fit:cover;}
+.list-check li{position:relative;padding-left:1.7rem;margin-bottom:.85rem;color:var(--ink-soft);}
+.list-check li::before{
+  content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.list-check li strong{color:var(--ink);}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.2rem;counter-reset:s;}
+.step{background:var(--card);border-radius:var(--radius);padding:1.4rem;border:1px solid var(--line);position:relative;transition:.2s;}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-4px);}
+.step::before{
+  counter-increment:s;content:"0" counter(s);font-weight:800;font-size:1.6rem;color:var(--brand-soft);
+  display:block;margin-bottom:.4rem;letter-spacing:.04em;
+}
+.step h3{margin-bottom:.35rem;font-size:1.02rem;}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line);}
+.timeline-item{position:relative;padding:0 0 1.7rem;}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.98rem;top:.45rem;width:14px;height:14px;border-radius:50%;
+  background:var(--card);border:3px solid var(--brand);
+}
+.timeline-item time{font-size:.8rem;color:var(--brand-dark);font-weight:700;letter-spacing:.06em;}
+.timeline-item h3{font-size:1.02rem;margin:.25rem 0 .3rem;}
+.timeline-item p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;font-size:1rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--brand);transition:transform .2s;flex:0 0 auto;line-height:1;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem;}
+.faq-a p{margin:0;font-size:.93rem;color:var(--ink-soft);}
+
+/* quotes */
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem;}
+.quote{background:var(--bg-alt);border-radius:var(--radius);padding:1.4rem;border-left:4px solid var(--accent);}
+.quote p{font-size:.95rem;margin-bottom:.8rem;}
+.quote cite{font-style:normal;font-size:.83rem;color:var(--ink-soft);font-weight:700;}
+
+/* newsletter / footer */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand) 0%,#c9501b 55%,#8f3710 100%);
+  color:#fff;border-radius:26px;padding:clamp(28px,4.5vw,56px);display:grid;
+  grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:rgba(255,255,255,.88);margin:0;}
+.cta-form{display:flex;flex-direction:column;gap:.7rem;}
+.cta-form input{
+  padding:.8rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.95rem;
+}
+.cta-form input::placeholder{color:rgba(255,255,255,.7);}
+.cta-form button{
+  padding:.8rem 1rem;border-radius:12px;border:0;background:var(--accent);color:#4a3200;
+  font-weight:800;cursor:pointer;transition:.18s;font-size:.95rem;
+}
+.cta-form button:hover{background:#ffd977;transform:translateY(-2px);}
+.form-msg{font-size:.85rem;color:#fff8e6;min-height:1.2em;}
+
+.site-footer{background:var(--ink);color:#cfd4da;padding:clamp(40px,5vw,64px) 0 1.5rem;margin-top:clamp(40px,6vw,80px);}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .9rem;letter-spacing:.06em;}
+.site-footer a{font-size:.9rem;color:#cfd4da;transition:.18s;}
+.site-footer a:hover{color:var(--accent);}
+.footer-links li{margin-bottom:.55rem;}
+.footer-bottom{
+  margin-top:2.5rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#9aa1a9;
+}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(224,102,42,.35);opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(34,38,43,.55);display:flex;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:300;opacity:0;pointer-events:none;transition:.22s;
+}
+.modal.show{opacity:1;pointer-events:auto;}
+.modal-box{
+  background:var(--card);border-radius:20px;max-width:440px;width:100%;padding:1.6rem 1.6rem 1.4rem;
+  box-shadow:var(--shadow);transform:translateY(12px);transition:.22s;
+}
+.modal.show .modal-box{transform:translateY(0);}
+.modal-box h3{margin-bottom:.6rem;}
+.modal-box p{font-size:.92rem;color:var(--ink-soft);}
+.modal-close{
+  margin-top:.6rem;background:var(--ink);color:#fff;border:0;border-radius:999px;
+  padding:.6rem 1.4rem;cursor:pointer;font-size:.9rem;font-weight:700;
+}
+.modal-close:hover{background:var(--brand-dark);}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.in{opacity:1;transform:none;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .split{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-menu{
+    display:none;width:100%;flex-direction:column;align-items:stretch;margin-left:0;
+    padding-bottom:.8rem;gap:.2rem;
+  }
+  .nav-menu.open{display:flex;}
+  .nav-menu a{padding:.6rem .9rem;border-radius:10px;}
+  .stats{grid-template-columns:1fr;gap:.7rem;text-align:left;}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .sec-head{flex-direction:column;align-items:flex-start;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="溏心volg 首页"><span class="logo-dot"></span>溏心volg</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">菜单</button>
+    <nav class="nav-menu" id="navMenu" aria-label="主导航">
+      <a href="#about" class="active">品牌故事</a>
+      <a href="#works">精选影像</a>
+      <a href="#method">慢煮方法</a>
+      <a href="#timeline">更新动态</a>
+      <a href="#voices">大家说</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-badge"><i></i>2026 冬季更新 · 第 128 期</span>
+        <h1 id="heroTitle">把日子煮出<span>溏心volg</span>的温度</h1>
+        <p class="lead">溏心volg 是一个在厨房与城市之间来回取景的内容品牌。我们用镜头记录一颗鸡蛋从常温到流心的四分钟，也记录早餐桌上那些不必说出口的关心。溏心volg 相信，柔软是一种可以被练习的生活能力。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">看看本期影像</a>
+          <a class="btn btn-ghost" href="#method">学一种慢煮方法</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>128+</strong><span>溏心volg 影像期数</span></div>
+          <div class="stat"><strong>36.5 万</strong><span>来自读者的收藏与复看</span></div>
+          <div class="stat"><strong>4′10″</strong><span>一颗溏心蛋的黄金刻度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1506976785307-8732e854ad03?auto=format&fit=crop&w=1000&q=70" alt="溏心volg 镜头下的半熟溏心蛋与晨光餐桌" width="1000" height="750" loading="eager">
+        <figcaption class="hero-caption">清晨六点四十，光线刚落到碗沿。这是溏心volg 最常见的一帧。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- about -->
+  <section id="about" aria-labelledby="aboutTitle" class="reveal">
+    <div class="wrap split">
+      <div class="split-figure">
+        <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=900&q=70" alt="溏心volg 创作者在厨房料理台前整理食材与计时器" width="900" height="720" loading="lazy">
+      </div>
+      <div>
+        <span class="eyebrow">About 溏心volg</span>
+        <h2 id="aboutTitle">一间小厨房，撑起一个生活方式品牌</h2>
+        <p class="lead">2019 年冬天，溏心volg 在十二平方米的出租屋厨房里拍下第一条视频。没有旁白，只有锅盖轻响和计时器走字。那一条内容之后，我们决定把它做成一件事：把日常的细小妥帖拍下来。</p>
+        <p>溏心volg 不做摆盘的炫技，也不追热点式的浮夸镜头。我们更在意水沸的温度、蛋壳在掌心轻轻作响的脆感、面条出锅前那三秒的犹豫。这些细节构成了品牌的底色。</p>
+        <ul class="list-check">
+          <li><strong>取材克制</strong>：溏心volg 的每一期只讲一个动作，讲透它，而不是堆满。</li>
+          <li><strong>步骤可信</strong>：所有时间与温度都经过反复实测，宁可写慢一点。</li>
+          <li><strong>节奏稳定</strong>：每年 52 期影像、12 个慢煮专题，不追更，也不缺席。</li>
+          <li><strong>真实场景</strong>：拍摄地点遍布老小区的窄厨、写字楼的休息间与露营车尾箱。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- works -->
+  <section id="works" aria-labelledby="worksTitle" class="reveal" style="background:var(--bg-alt);">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Selected Works</span>
+          <h2 id="worksTitle">溏心volg 精选影像与食谱</h2>
+          <p class="lead">按主题筛选，或用关键词搜索。每一条影像都附有可复现的步骤与用时提示。</p>
+        </div>
+        <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制本页链接</button>
+      </div>
+
+      <div class="filters" role="group" aria-label="影像主题筛选">
+        <button class="filter-btn active" data-filter="all" type="button">全部</button>
+        <button class="filter-btn" data-filter="egg" type="button">溏心蛋</button>
+        <button class="filter-btn" data-filter="noodle" type="button">面食</button>
+        <button class="filter-btn" data-filter="lunch" type="button">便当</button>
+        <button class="filter-btn" data-filter="sweet" type="button">甜点</button>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="workSearch" placeholder="搜索溏心volg 影像，例如：溏心蛋、拌面、便当" aria-label="搜索内容">
+        <button class="btn btn-ghost" id="resetSearch" type="button">清空</button>
+      </div>
+
+      <div class="grid-cards" id="workGrid">
+
+        <article class="card" data-cat="egg" data-keywords="溏心蛋 慢煮 鸡蛋 早餐">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1498654896293-37aacf113fd9?auto=format&fit=crop&w=800&q=70" alt="溏心volg 演示水煮溏心蛋时蛋黄流心的静置状态" width="800" height="500" loading="lazy">
+            <span class="tag">溏心蛋</span>
+          </div>
+          <div class="card-body">
+            <h3>四分钟与十分钟：溏心蛋的两条边界</h3>
+            <p>同一颗蛋，煮到四分钟是流动的，煮到十分钟是抿得住的。溏心volg 用一锅水把这两条边界拍清楚，并给出离火后余温的修正值。</p>
+            <div class="card-meta">
+              <span>第 128 期 · 06:32</span>
+              <div class="card-actions">
+                <button class="chip-btn like-btn" type="button" aria-label="为这条内容点赞">赞 <b>214</b></button>
+                <button class="chip-btn save-btn" type="button" aria-label="收藏这条内容">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="noodle" data-keywords="面食 拌面 葱油 宵夜">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=70" alt="溏心volg 拍摄的葱油拌面与溏心蛋黄拌匀瞬间" width="800" height="500" loading="lazy">
+            <span class="tag">面食</span>
+          </div>
+          <div class="card-body">
+            <h3>一勺葱油，把面拌成午后的样子</h3>
+            <p>小火慢炸的葱段要等到颜色像旧照片才关火。溏心volg 在这期里把油温分成三档，说明白为什么最后三十秒最不能走神。</p>
+            <div class="card-meta">
+              <span>第 126 期 · 05:18</span>
+              <div class="card-actions">
+                <button class="chip-btn like-btn" type="button" aria-label="为这条内容点赞">赞 <b>176</b></button>
+                <button class="chip-btn save-btn" type="button" aria-label="收藏这条内容">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="lunch" data-keywords="便当 工作日 午餐 备餐">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=70" alt="溏心volg 整理的蔬菜与蛋类工作日便当盒" width="800" height="500" loading="lazy">
+            <span class="tag">便当</span>
+          </div>
+          <div class="card-body">
+            <h3>周日傍晚的四盒饭：工作日便当的时间账</h3>
+            <p>把四天的午餐提前做完，需要解决的从来不是食谱，而是水分、配色与复热。溏心volg 记录了一次完整的备餐流水线。</p>
+            <div class="card-meta">
+              <span>第 121 期 · 07:04</span>
+              <div class="card-actions">
+                <button class="chip-btn like-btn" type="button" aria-label="为这条内容点赞">赞 <b>149</b></button>
+                <button class="chip-btn save-btn" type="button" aria-label="收藏这条内容">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sweet" data-keywords="甜点 布丁 焦糖 下午茶">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=70" alt="溏心volg 制作的焦糖布丁表面微微颤动的成品" width="800" height="500" loading="lazy">
+            <span class="tag">甜点</span>
+          </div>
+          <div class="card-body">
+            <h3>焦糖布丁的耐心：蒸与烤之间差了什么</h3>
+            <p>同样是蛋奶液，隔水蒸出的布丁更轻，水浴烤出的更厚。溏心volg 用两个小碗并排拍下，让差别自己说话。</p>
+            <div class="card-meta">
+              <span>第 117 期 · 06:11</span>
+              <div class="card-actions">
+                <button class="chip-btn like-btn" type="button" aria-label="为这条内容点赞">赞 <b>203</b></button>
+                <button class="chip-btn save-btn" type="button" aria-label="收藏这条内容">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="egg" data-keywords="溏心蛋 酱油 腌制 冷藏">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=800&q=70" alt="溏心volg 拍摄的酱油腌蛋在玻璃罐中浸渍的层叠画面" width="800" height="500" loading="lazy">
+            <span class="tag">溏心蛋</span>
+          </div>
+          <div class="card-body">
+            <h3>腌渍六小时：把流心封进酱油里</h3>
+            <p>腌蛋的难点不在配比，而在时间。六小时太短，十二小时太咸，溏心volg 把中间每个小时的蛋黄状态都留了帧。</p>
+            <div class="card-meta">
+              <span>第 112 期 · 04:47</span>
+              <div class="card-actions">
+                <button class="chip-btn like-btn" type="button" aria-label="为这条内容点赞">赞 <b>188</b></button>
+                <button class="chip-btn save-btn" type="button" aria-label="收藏这条内容">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="noodle" data-keywords="面食 番茄 汤面 暖胃">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&w=800&q=70" alt="溏心volg 拍摄的番茄汤面冒着热气的特写" width="800" height="500" loading="lazy">
+            <span class="tag">面食</span>
+          </div>
+          <div class="card-body">
+            <h3>降温那天的番茄汤面</h3>
+            <p>番茄要炒到起沙，酸味才会变得温柔。这一期溏心volg 顺手拍了窗外的雨声，剪辑时没有删掉。</p>
+            <div class="card-meta">
+              <span>第 109 期 · 05:55</span>
+              <div class="card-actions">
+                <button class="chip-btn like-btn" type="button" aria-label="为这条内容点赞">赞 <b>161</b></button>
+                <button class="chip-btn save-btn" type="button" aria-label="收藏这条内容">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="no-result" id="noResult">没有找到匹配的溏心volg 影像，换个关键词试试，例如“溏心蛋”或“便当”。</p>
+    </div>
+  </section>
+
+  <!-- method -->
+  <section id="method" aria-labelledby="methodTitle" class="reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Slow Method</span>
+          <h2 id="methodTitle">溏心volg 的四个慢煮步骤</h2>
+          <p class="lead">把一件小事做完整，是溏心volg 反复练习的方法。它适用于一颗蛋，也适用于一个晚上。</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>读水温</h3>
+          <p>水刚起小泡时下蛋，不算沸点。温度稳定后食材才愿意交出它本来的味道。</p>
+        </div>
+        <div class="step">
+          <h3>定时间</h3>
+          <p>计时器响之前不要掀盖。溏心volg 把时间写给食材，不写给自己。</p>
+        </div>
+        <div class="step">
+          <h3>留余温</h3>
+          <p>离火后的三十秒仍在熟成。这一段常被忽略，却决定了口感的细腻程度。</p>
+        </div>
+        <div class="step">
+          <h3>慢慢吃</h3>
+          <p>端上桌，坐下来。溏心volg 相信，好的食物值得被吃完，而不是被拍完。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- timeline -->
+  <section id="timeline" aria-labelledby="timelineTitle" class="reveal" style="background:var(--bg-alt);">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Updates</span>
+          <h2 id="timelineTitle">溏心volg 近期动态</h2>
+          <p class="lead">影像上线、线下活动与季节专题，都在这里按时间排列。</p>
+        </div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>冬季专题《暖手的四分钟》上线</h3>
+          <p>溏心volg 挑选了七个城市里的小厨房，记录开水与蛋相遇的四分钟。专题共七期，每周四更新。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-10-16">2026 年 10 月 16 日</time>
+          <h3>线下慢煮工作坊完成三场</h3>
+          <p>在社区共享厨房，读者与溏心volg 一起练习计时与静置，五十六位参与者带走了自己的第一颗溏心蛋。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-09-05">2026 年 9 月 5 日</time>
+          <h3>年度影像合集《柔软练习》发布</h3>
+          <p>合集收录了 52 期内容的分镜与文字笔记，是一份可以照着做的慢煮记录。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-07-22">2026 年 7 月 22 日</time>
+          <h3>溏心volg 品牌周边第一批送出</h3>
+          <p>陶瓷计时碗与亚麻围裙由读者投票选出，配色取自我们最早使用的那口旧锅。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- voices -->
+  <section id="voices" aria-labelledby="voicesTitle" class="reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Voices</span>
+          <h2 id="voicesTitle">看过溏心volg 的人怎么说</h2>
+          <p class="lead">来自读者的一小部分反馈，按季度抽取整理。</p>
+        </div>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote">
+          <p>照着溏心volg 的计时方法试了三次，第一次终于吃到能流心的蛋。原来差别真的在离火后的那几十秒。</p>
+          <cite>—— 杭州 · 林同学</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>喜欢这档内容的安静。没有夸张配乐，也没有很多话，看着水慢慢开，自己的心也慢下来。</p>
+          <cite>—— 成都 · 陈女士</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>便当那期让我重新开始做午饭。周日备四盒，工作日的下午不再被外卖情绪牵着走。</p>
+          <cite>—— 深圳 · 阿维</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>溏心volg 最难的是把步骤写得足够细，细到不会做饭的人也敢下手，这点做得很踏实。</p>
+          <cite>—— 南京 · 顾爸爸</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- faq -->
+  <section id="faq" aria-labelledby="faqTitle" class="reveal" style="background:var(--bg-alt);">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">FAQ</span>
+          <h2 id="faqTitle">关于溏心volg 的常见问题</h2>
+          <p class="lead">点击展开查看回答。若仍需要帮助，可通过页面底部的方式联系编辑部。</p>
+        </div>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">溏心volg 这个名字是什么意思？</button>
+          <div class="faq-a"><p>溏心指的是蛋黄半熟、外柔内流的质地；volg 是我们对影像记录的叫法。合起来就是“把日子拍到刚刚好的柔软”。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">内容的更新频率是怎样的？</button>
+          <div class="faq-a"><p>日常影像每周四更新一期，季节专题每月上线一组，遇到线下活动会加更特别篇。所有时间都会提前在动态一栏预告。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">为什么不同的炉具煮蛋时间不一样？</button>
+          <div class="faq-a"><p>水的升温曲线不同。溏心volg 建议先用一颗蛋试水，记下从下蛋到离火的时间作为基准，再按个人喜欢的稠度上下浮动半分钟。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">可以投稿自己的溏心过程吗？</button>
+          <div class="faq-a"><p>可以。我们每季度会挑选读者投稿做成小合集，题材不限于蛋，只要是你认真对待的一次下厨都欢迎。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">周边产品还会继续做吗？</button>
+          <div class="faq-a"><p>会。我们每年只做一到两件日常用品，坚持小批量，确保用起来顺手，也不占用太多厨房空间。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- cta -->
+  <section aria-labelledby="ctaTitle" class="reveal">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">把溏心volg 的最新一期放进你的邮箱</h2>
+          <p>每周四早晨发送一封短信：本期主题、关键时间点与一句厨房笔记。不推送，不打扰，随时可以退出。</p>
+        </div>
+        <form class="cta-form" id="subscribeForm" novalidate>
+          <label class="sr-only" for="emailInput" style="position:absolute;left:-9999px;">邮箱地址</label>
+          <input type="email" id="emailInput" placeholder="输入你的邮箱地址" autocomplete="email">
+          <button type="submit">订阅溏心volg 周报</button>
+          <span class="form-msg" id="formMsg" role="status" aria-live="polite"></span>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>溏心volg</h4>
+        <p style="font-size:.9rem;color:#b9c0c7;max-width:32ch;">一个把溏心蛋与慢煮日常拍给城市人看的生活方式品牌。内容独立制作，更新稳定。</p>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul class="footer-links">
+          <li><a href="#works">精选影像</a></li>
+          <li><a href="#method">慢煮方法</a></li>
+          <li><a href="#timeline">更新动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul class="footer-links">
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#voices">读者声音</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul class="footer-links">
+          <li><a href="mailto:hello@tangxinvolg.example">hello@tangxinvolg.example</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 溏心volg · 保留所有权利</span>
+      <span>内容仅供分享与学习，转载请联系编辑部</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">收藏成功</h3>
+    <p id="modalText">这条溏心volg 影像已经加入你的收藏夹。下次打开本页可以继续查看它。</p>
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "溏心volg",
+  "description": "溏心volg 是记录溏心蛋、慢煮美食与治愈生活方式的内容品牌。",
+  "url": "https://tangxinvolg.example/",
+  "logo": "https://tangxinvolg.example/logo.png",
+  "sameAs": ["https://tangxinvolg.example/works"],
+  "foundingDate": "2019-12",
+  "slogan": "把日子煮出溏心volg 的温度"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "溏心volg",
+  "url": "https://tangxinvolg.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://tangxinvolg.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  navToggle.addEventListener('click', function(){
+    var open = navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  navMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(navMenu.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateActive(){
+    var y = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= y) idx = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* modal */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('show');
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') modal.classList.remove('show'); });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏');
+    }
+  });
+
+  /* 筛选 */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var searchInput = document.getElementById('workSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') + ' ' + card.textContent).toLowerCase();
+      var okCat = (currentFilter === 'all' || cat === currentFilter);
+      var okQ = (q === '' || kw.indexOf(q) !== -1);
+      var show = okCat && okQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('resetSearch').addEventListener('click', function(){
+    searchInput.value = '';
+    filterBtns.forEach(function(b){ b.classList.remove('active'); });
+    filterBtns[0].classList.add('active');
+    currentFilter = 'all';
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      numEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      showToast(liked ? '已为这条溏心volg 影像点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      if(saved){
+        openModal('收藏成功', '这条溏心volg 影像已经加入你的收藏夹。下次打开本页可以继续查看它。');
+      } else {
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        if(other !== item && other.classList.contains('open')){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+    });
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('subscribeForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+    if(!ok){
+      formMsg.textContent = '请填写一个可接收邮件的邮箱地址。';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，下一期会在周四早晨送达。';
+    emailInput.value = '';
+    showToast('已加入溏心volg 周报');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 400);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动显现 */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.08});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
